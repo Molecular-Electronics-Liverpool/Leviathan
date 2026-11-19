@@ -1,4 +1,6 @@
 # Leviathan
+[![DOI](https://zenodo.org/badge/1331028003.svg)](https://doi.org/10.5281/zenodo.23921466)  
+
 LabVIEW codebase for the Leviathan STM-Break Junction.
 
 
@@ -25,7 +27,6 @@ If you use this 'Leviathan' software or any of its constituent subVIs within in 
 
 > J. M. F. Morris, R. T. Abram, C. E. Spano, R. Listo, A. Larbi, Z. Irlam, and A. Vezzoli (2026). Leviathan: STMBJ Control System (Version 4.1.0). Zenodo. https://doi.org/10.5281/zenodo.23921467
 
-[![DOI](https://zenodo.org/badge/1331028003.svg)](https://doi.org/10.5281/zenodo.23921466)
 
 ## License
 
