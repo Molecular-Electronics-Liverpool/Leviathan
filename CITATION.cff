@@ -2,23 +2,25 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Morris"
-    given-names: "James M. F."  # Corresponding Author
+    given-names: "James M. F."
     email: "jamesmo@liverpool.ac.uk"
+    orcid: "https://orcid.org/0009-0000-2333-3973"
   - family-names: "Abram"
     given-names: "R. Tom"
   - family-names: "Spano"
     given-names: "Chiara E."
+    orcid: "https://orcid.org/0000-0001-6889-5099"
   - family-names: "Listo"
     given-names: "Roberto"
+    orcid: "https://orcid.org/0009-0003-9777-7923"
   - family-names: "Larbi"
     given-names: "Adam"
   - family-names: "Irlam"
-    given-names: "Zoe"
+    given-names: "Zoë"
   - family-names: "Vezzoli"
-    given-names: "Andrea"      # Corresponding Author
+    given-names: "Andrea"
     email: "Andrea.Vezzoli@liverpool.ac.uk"
+    orcid: "https://orcid.org/0000-0002-8059-0113"
 title: "Leviathan: STMBJ Control System"
 doi: 10.5281/zenodo.23921466
-version: "4.1.0"
-date-released: 2026-08-11
 url: "https://github.com/Molecular-Electronics-Liverpool/Leviathan"
